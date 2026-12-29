@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Splits: every bill, fairly split</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A free app for splitting bills with friends, in any currency. Scan receipts, move over from Splitwise, settle up. No limits, no ads, no paid plan.">
+<meta name="theme-color" content="#2f3af7">
+<link rel="canonical" href="https://veluribharath.github.io/splits-website/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Splits: every bill, fairly split">
+<meta property="og:description" content="A free app for splitting bills with friends, in any currency. No limits, no ads, no paid plan.">
+<meta property="og:url" content="https://veluribharath.github.io/splits-website/">
+<meta property="og:image" content="https://veluribharath.github.io/splits-website/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Splits coin in two halves, beside the words Every bill, fairly split.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="preload" href="fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero" id="top">
+  <nav aria-label="Main">
+    <a class="logo" href="#top"><svg viewBox="0 0 200 200" aria-hidden="true"><path class="l" d="M96 8a92 92 0 0 0 0 184z"/><path class="r" d="M104 8a92 92 0 0 1 0 184z"/></svg>Splits</a>
+    <a href="#features">Features</a>
+    <a href="#move">Moving from Splitwise</a>
+    <a href="#questions">Questions</a>
+  </nav>
+  <div class="say">
+    <h1>Every bill, fairly split.</h1>
+    <p>Trips, rent, dinners and everything else you share, in any currency. No limits, no ads, no paid plan.</p>
+    <div class="acts"><a class="button" href="#try">Split a bill right here</a></div>
+    <p class="status">In testing on Android and iPhone. Not in the app stores yet.</p>
+  </div>
+  <div class="art">
+    <svg class="half left" viewBox="0 0 100 200" aria-hidden="true"><path d="M100 0a100 100 0 0 0 0 200z"/></svg>
+    <svg class="half right" viewBox="0 0 100 200" aria-hidden="true"><path d="M0 0a100 100 0 0 1 0 200z"/></svg>
+    <div class="phone"><img src="img/home.webp" width="780" height="1688" fetchpriority="high" alt="The Splits home screen: you’re owed €1,527.44, with what each person owes below."></div>
+  </div>
+</header>
+
+<main id="main">
+<section class="try" id="try">
+  <div class="intro">
+    <h2>Priya only had the risotto</h2>
+    <p>So Priya only pays for the risotto. Tap a face to change who had what. Tax and tip follow what each person ordered, and the shares always add up to the cent.</p>
+    <div class="money" role="group" aria-label="Currency" id="money"></div>
+  </div>
+  <div class="bill">
+    <p class="place"><b>Harbour Kitchen</b><span>A made-up dinner for four</span></p>
+    <ul id="items"></ul>
+    <label class="tip" for="tip"><span>Tax and tip</span><input id="tip" type="range" min="0" max="25" value="10"><output for="tip" id="tipsum"></output></label>
+    <p class="sum"><span>Total</span><b id="total"></b></p>
+  </div>
+  <div class="result" id="result">
+    <svg class="coin" viewBox="0 0 200 270" aria-hidden="true"><path class="l" d="M97 43a92 92 0 0 0 0 184z"/><path class="r" d="M103 43a92 92 0 0 1 0 184z"/></svg>
+    <p id="lead"></p>
+    <strong id="owed"></strong>
+    <ul id="people"></ul>
+    <button type="button" id="settle">Settle up</button>
+    <p class="live" role="status" id="live"></p>
+  </div>
+  <noscript><p>This part needs JavaScript. In the app, you pick who had each dish and Splits works out the rest.</p></noscript>
+</section>
+
+<section class="features" id="features" aria-label="Features">
+  <article class="panel coral">
+    <div>
+      <h2>Photograph the receipt, skip the typing</h2>
+      <p>Splits reads the dishes and prices, and you pick who had what. The photo is read on your phone and isn’t sent to a scanning service.</p>
+    </div>
+    <div class="phone light"><img src="img/items.webp" width="780" height="1688" loading="lazy" alt="Splitting a receipt by item, with the people who shared each dish picked under it."></div>
+  </article>
+  <article class="panel tint">
+    <div>
+      <h2>One place for the whole trip</h2>
+      <p>Put flights, the apartment and late-night pastries in one group. Splits keeps the running balance and cuts it down to a few payments that make everyone even.</p>
+    </div>
+    <div class="phone"><img src="img/group.webp" width="780" height="1688" loading="lazy" alt="A group called Lisbon weekend, with its balance and a list of shared expenses."></div>
+  </article>
+  <article class="panel ink wide">
+    <div>
+      <h2>See where it all went</h2>
+      <p>Your share by month and by category, for one group or all of them. Search finds any expense you ever added.</p>
+    </div>
+    <div class="phone light"><img src="img/spending.webp" width="780" height="1688" loading="lazy" alt="The spending screen: six months of your share as bars, with categories below."></div>
+    <div class="phone light second"><img src="img/settle.webp" width="780" height="1688" loading="lazy" alt="The settle up screen, with a reminder message ready to copy."></div>
+  </article>
+</section>
+
+<section class="more">
+  <h2>All of it is free, and none of it runs out</h2>
+  <dl>
+    <div><dt>Unlimited expenses</dt><dd>Add as many as you like, every day.</dd></div>
+    <div><dt>Six ways to split</dt><dd>Equally, by amount, percent, shares, plus or minus, or by item.</dd></div>
+    <div><dt>Bank statements</dt><dd>Open a CSV, OFX or QFX file from your bank and pick what to split. It stays on your device.</dd></div>
+    <div><dt>Repeating bills</dt><dd>Rent and internet add themselves, weekly to yearly.</dd></div>
+    <div><dt>Works offline</dt><dd>Everything saves to your phone first, on a plane or in a basement bar.</dd></div>
+    <div><dt>Your data, yours</dt><dd>Export any group as a spreadsheet, or back up everything to one file.</dd></div>
+  </dl>
+</section>
+
+<section class="world">
+  <h2>Dinner in yen, rent in euros</h2>
+  <p>Splits handles more than 150 currencies, including the ones without cents. Convert an expense at that day’s rate, or type the rate you actually paid.</p>
+  <div class="notes" aria-hidden="true"><span>¥12,800</span><span>€612.00</span><span>₹4,650.00</span><span>R$ 238,90</span><span>£46.20</span><span>$120.48</span><span>₩58,000</span><span>CHF 74.50</span></div>
+</section>
+
+<section class="move" id="move">
+  <div>
+    <h2>Bring your history from Splitwise</h2>
+    <p>Splits reads the spreadsheets Splitwise lets everyone export, so your groups, people, expenses and past payments come along.</p>
+    <ol>
+      <li><b>Export</b><span>In Splitwise, open a group’s settings and choose Export as spreadsheet.</span></li>
+      <li><b>Pick the files</b><span>Choose them all at once in Splits. It checks every balance against the file’s own total.</span></li>
+      <li><b>Take your time</b><span>Still using both? Export again later and only what’s new is added.</span></li>
+    </ol>
+    <p class="small">The spreadsheets don’t include comments, notes, receipt photos or repeating bills, so those stay behind.</p>
+  </div>
+  <div class="phone"><img src="img/import.webp" width="780" height="1688" loading="lazy" alt="The import screen in Splits, with the steps for moving from Splitwise."></div>
+</section>
+
+<section class="questions" id="questions">
+  <h2>Questions</h2>
+  <div>
+    <details open><summary>When can I get it?</summary><p>There’s no date yet. Splits is being tested on real Android phones and iPhones. Download links will go on this page once it’s ready.</p></details>
+    <details><summary>Is it really free?</summary><p>Yes. Every feature on this page is included. There is no paid plan, no limit on expenses and no advertising.</p></details>
+    <details><summary>Can my friends see the same group?</summary><p>Not yet. Today each phone keeps its own copy. Sharing a group between phones is the main thing still being finished.</p></details>
+    <details><summary>Does Splits move the money?</summary><p>No. It works out who owes what and records payments. You can add your own PayPal, Venmo, UPI, PIX or bank details, so people pay you the way they already do.</p></details>
+    <details><summary>Can it read receipts in any language?</summary><p>On Android it reads Latin, Chinese, Japanese, Korean and Devanagari writing, but not Cyrillic or Arabic yet. The iPhone app uses Apple’s own text reader, so it reads the languages your iPhone can. You can always type the amounts instead.</p></details>
+    <details><summary>Where is my data?</summary><p>On your phone. You can use Splits without an account, and save a backup file whenever you like.</p></details>
+  </div>
+</section>
+</main>
+
+<footer id="end">
+  <svg class="coin" viewBox="0 0 200 270" aria-hidden="true"><path class="l" d="M97 43a92 92 0 0 0 0 184z"/><path class="r" d="M103 43a92 92 0 0 1 0 184z"/></svg>
+  <h2>All settled up</h2>
+  <p>Coming to Android and iPhone.</p>
+  <p class="fine">Screens show made-up people and amounts. Splits is not affiliated with Splitwise.</p>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
