@@ -14,6 +14,7 @@ To see it locally: `python3 -m http.server`, then open http://localhost:8000.
 |---|---|
 | The app's coin, colours, typeface and springs, unchanged | The page and the app should feel like one product |
 | The hero opens the coin's halves around the phone, and the last screen closes them | It is the app's own idea: apart when money is owed, together when everyone is even |
+| The logo's right half sits higher than the left | It matches the app's icon from 0.2.6, and shows something still to even out |
 | A bill visitors can split, with the app's arithmetic | It shows what the app does without a download, which nobody can have yet |
 | Says that Splits isn't in the stores and that sharing between phones isn't finished | People shouldn't find out after getting interested |
 | No comparison table, reviews, user numbers or store badges | None would be true or checkable today |
